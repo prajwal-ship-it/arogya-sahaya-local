@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/gray_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/ElderlyLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Systolic BP (High)" />
+
+        <EditText
+            android:id="@+id/etSystolic"
+            style="@style/ElderlyInput"
+            android:layout_width="match_parent"
+            android:hint="e.g. 120"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            style="@style/ElderlyLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Diastolic BP (Low)" />
+
+        <EditText
+            android:id="@+id/etDiastolic"
+            style="@style/ElderlyInput"
+            android:layout_width="match_parent"
+            android:hint="e.g. 80"
+            android:inputType="number"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            style="@style/ElderlyLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Heart Rate (Pulse)" />
+
+        <EditText
+            android:id="@+id/etHeartRate"
+            style="@style/ElderlyInput"
+            android:layout_width="match_parent"
+            android:hint="e.g. 72"
+            android:inputType="number"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnLogVitals"
+            style="@style/SaveButton"
+            android:layout_width="match_parent"
+            android:text="Log Today's Vitals"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            style="@style/ElderlyLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Health Trends (Last 7 Days)"
+            android:layout_marginBottom="16dp" />
+
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/vitalChart"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginBottom="24dp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/insightCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#E8F5E9"
+            app:strokeWidth="1dp"
+            app:strokeColor="#A5D6A7"
+            android:layout_marginBottom="24dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp">
+
+                <ProgressBar
+                    android:id="@+id/pbInsight"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_centerInParent="true"
+                    android:visibility="gone" />
+
+                <TextView
+                    android:id="@+id/tvHealthInsight"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Saving vitals... getting health insights soon!"
+                    android:textSize="18sp"
+                    android:textColor="@color/black"
+                    android:lineSpacingExtra="4dp" />
+
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

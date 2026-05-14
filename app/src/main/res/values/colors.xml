@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_green">#1B5E20</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="eye_accent">#5C6BC0</color>
+    <color name="bp_accent">#66BB6A</color>
+    <color name="vaccine_accent">#42A5F5</color>
+    <color name="general_accent">#FFA726</color>
+</resources>

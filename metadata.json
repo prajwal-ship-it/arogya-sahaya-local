@@ -1,0 +1,6 @@
+{
+  "name": "Arogya-Sahaya Local",
+  "description": "A native Android healthcare assistant for the elderly with pill reminders, vital logging, and emergency SOS.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": []
+}
